@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>МДМ — Кухни и корпусная мебель на заказ в Рыбинске</title>
+  <meta name="description" content="Мебель на заказ МДМ в Рыбинске (ул. Большая Тоговщинская, 16). Кухни, шкафы и гардеробные по индивидуальным размерам, более 12 лет опыта, работа по договору." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%236b5344'/%3E%3Cpath d='M8 22V10h4l4 6 4-6h4v12h-3v-7l-5 7-5-7v7H8z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg: #f5f3ef; --paper: #ffffff; --ink: #1f1d1a; --muted: #625c55; --line: #e1dcd3; --oak: #6b5344; --oak-d: #533f33; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body { font-family: 'Golos Text', system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; }
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .wrap { width: min(100% - 32px, 1160px); margin-inline: auto; }
+    header { position: sticky; top: 0; z-index: 20; background: rgba(245,243,239,0.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .nav { height: 64px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { font-weight: 700; font-size: 1.08rem; white-space: nowrap; }
+    .nav-links { display: flex; gap: 22px; color: var(--muted); font-size: 0.92rem; }
+    .tel { font-weight: 600; font-size: 0.92rem; white-space: nowrap; }
+    .hero { padding: 48px 0 56px; border-bottom: 1px solid var(--line); }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 40px; align-items: end; }
+    h1 { font-size: clamp(1.95rem, 4vw, 3.35rem); line-height: 1.08; letter-spacing: -0.028em; margin-bottom: 18px; }
+    .hero p { color: var(--muted); font-size: 1.03rem; max-width: 500px; margin-bottom: 26px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 6px; font-weight: 600; font-size: 0.93rem; border: 1px solid var(--ink); cursor: pointer; }
+    .btn-oak { background: var(--oak); border-color: var(--oak); color: #fff; }
+    .btn-oak:hover { background: var(--oak-d); }
+    .btn-line { background: transparent; color: var(--ink); }
+    .panel { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+    .panel-photo { aspect-ratio: 16 / 10; background: #e6e0d7; }
+    .panel-body { padding: 18px 20px; display: grid; gap: 11px; }
+    .fact { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+    .fact:last-child { border-bottom: none; padding-bottom: 0; }
+    .fact span { color: var(--muted); }
+    section { padding: 58px 0; border-bottom: 1px solid var(--line); }
+    h2 { font-size: clamp(1.5rem, 2.5vw, 2.15rem); letter-spacing: -0.025em; margin-bottom: 10px; }
+    .sub { color: var(--muted); max-width: 560px; margin-bottom: 26px; }
+    .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .card { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 22px; }
+    .card h3 { font-size: 1.04rem; margin-bottom: 6px; }
+    .card p { font-size: 0.9rem; color: var(--muted); }
+    .calc { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: center; }
+    .form { display: grid; gap: 12px; }
+    .form input, .form select { width: 100%; padding: 12px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); font-size: 0.94rem; }
+    .note { font-size: 0.84rem; color: var(--muted); }
+    .contacts { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 28px; }
+    .clist { display: grid; gap: 14px; align-content: start; }
+    .clist small { display: block; color: var(--muted); font-size: 0.8rem; }
+    .clist span { font-size: 1.05rem; font-weight: 600; }
+    .map { min-height: 320px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+    .map iframe { display: block; width: 100%; height: 100%; min-height: 320px; border: 0; }
+    footer { padding: 24px 0; font-size: 0.82rem; color: var(--muted); }
+    .mobile-bar { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,0.96); backdrop-filter: blur(12px); border-top: 1px solid var(--line); }
+    .mobile-bar .btn { min-height: 44px; width: 100%; font-size: 0.88rem; }
+    @media (max-width: 860px) { .nav-links { display: none; } .hero { padding: 30px 0 40px; } .hero-grid, .grid3, .calc, .contacts { grid-template-columns: 1fr; gap: 20px; } section { padding: 42px 0; } .map, .map iframe { min-height: 270px; height: 270px; } .mobile-bar { display: grid; } body { padding-bottom: 72px; } }
+    @media (max-width: 520px) { .actions { flex-direction: column; } .actions .btn { width: 100%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">МДМ Мебель</a>
+      <nav class="nav-links"><a href="#catalog">Что делаем</a><a href="#calc">Расчёт</a><a href="#contacts">Контакты</a></nav>
+      <a class="tel" href="tel:+79051357505">+7 (905) 135-75-05</a>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Кухни и шкафы на заказ по договору в Рыбинске</h1>
+          <p>Более 12 лет опыта. Индивидуальные размеры, аккуратная сборка и понятная смета до начала работ.</p>
+          <div class="actions">
+            <a class="btn btn-oak" href="#calc">Рассчитать проект</a>
+            <a class="btn btn-line" href="https://vk.com/mebel_mdm76" target="_blank" rel="noopener">Примеры в ВК</a>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-photo"><img src="assets/hero.jpg" alt="Кухня и встроенный шкаф — пример проекта МДМ" /></div>
+          <div class="panel-body">
+            <div class="fact"><span>Опыт работы</span><strong>Более 12 лет</strong></div>
+            <div class="fact"><span>Рейтинг Яндекс Карт</span><strong>4.4</strong></div>
+            <div class="fact"><span>График</span><strong>Пн–Пт 09:00–18:00</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section id="catalog">
+      <div class="wrap">
+        <h2>Мебель под ваши размеры</h2>
+        <p class="sub">Замер, проект, изготовление и монтаж — всё в одном месте по договору.</p>
+        <div class="grid3">
+          <div class="card"><h3>Кухни на заказ</h3><p>Планировка под вашу технику и коммуникации, удобное хранение и прочные фасады.</p></div>
+          <div class="card"><h3>Шкафы и гардеробные</h3><p>Встроенные и корпусные решения до потолка с продуманным наполнением.</p></div>
+          <div class="card"><h3>Работа по договору</h3><p>Фиксируем сроки и стоимость заранее, без скрытых доплат при сборке.</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="calc">
+      <div class="wrap">
+        <div class="calc">
+          <div>
+            <h2>Узнать ориентир по цене</h2>
+            <p style="color:var(--muted); max-width:440px;">Выберите тип мебели и примерные размеры — скопируем готовый текст для отправки в группу ВКонтакте.</p>
+          </div>
+          <div class="form">
+            <select id="item"><option>Кухня на заказ</option><option>Шкаф / гардеробная</option><option>Прихожая / корпусная мебель</option></select>
+            <input id="size" type="text" placeholder="Примерный размер (например, 3 метра)" />
+            <button class="btn btn-oak" id="btn" type="button">Скопировать запрос и открыть ВК</button>
+            <div class="note" id="out"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contacts">
+      <div class="wrap contacts">
+        <div class="clist">
+          <h2>Контакты в Рыбинске</h2>
+          <div><small>Адрес</small><span>ул. Большая Тоговщинская, 16 (1 этаж)</span></div>
+          <div><small>Телефоны</small><span><a href="tel:+79051357505">+7 (905) 135-75-05</a><br /><a href="tel:88001017506">8 (800) 101-75-06</a></span></div>
+          <div><small>График</small><span>Пн–Пт 09:00–18:00</span></div>
+          <div class="actions">
+            <a class="btn btn-oak" href="https://vk.com/mebel_mdm76" target="_blank" rel="noopener">ВКонтакте</a>
+            <a class="btn btn-line" href="tel:+79051357505">Позвонить</a>
+          </div>
+        </div>
+        <div class="map"><iframe src="https://yandex.ru/map-widget/v1/?ll=38.784178%2C58.067801&z=15&pt=38.784178,58.067801,pm2rdm" title="МДМ Мебель на карте Рыбинска"></iframe></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">МДМ — мебель на заказ, Рыбинск. Иллюстративное фото на демо — при запуске заменим на ваши.</div></footer>
+  <div class="mobile-bar">
+    <a class="btn btn-line" href="tel:+79051357505">Позвонить</a>
+    <a class="btn btn-oak" href="https://vk.com/mebel_mdm76" target="_blank" rel="noopener">ВКонтакте</a>
+  </div>
+  <script>
+    document.getElementById('btn').addEventListener('click', async () => {
+      const item = document.getElementById('item').value;
+      const size = document.getElementById('size').value.trim() || 'уточню при замере';
+      const msg = `Здравствуйте! Интересует ${item}, примерный размер: ${size}. Подскажите ориентир по цене и срокам?`;
+      try { await navigator.clipboard.writeText(msg); document.getElementById('out').textContent = 'Скопировано! Открываю группу ВК.'; } catch { document.getElementById('out').textContent = msg; }
+      window.open('https://vk.com/mebel_mdm76', '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
